@@ -37,7 +37,7 @@
 
 ## 支持 PDF 划词
 
-得益于 [pdf.js](https://github.com/mozilla/pdf.js)，扩展现支持 PDF 阅读**（只能在扩展中打开 PDF，不支持在其它地方打开）**。三种方式使用：
+得益于 [pdf.js](https://github.com/mozilla/pdf.js)，扩展现支持 PDF 阅读（**只能在扩展中打开 PDF，不支持在其它地方打开**）。三种方式使用：
 
 - 右键右上方的图标，选择“**打开为 PDF**”
   - 如果当前页面是 PDF 链接，扩展会加载当前 PDF 链接。

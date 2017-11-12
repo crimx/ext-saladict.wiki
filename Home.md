@@ -4,7 +4,7 @@
   <a href="https://www.crimx.com/crx-saladict/" target="_blank"><img src="https://github.com/crimx/crx-saladict/blob/dev/screen.gif?raw=true" /></a>
 </p>
 
-安装/下载：<https://www.crimx.com/crx-saladict/>。其他来源请对比扩展 id `llaedkbjocejfmnnkibmdklmbnkfkmle` 以防篡改。
+安装/下载：<https://www.crimx.com/crx-saladict/>。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
 
 功能一览：
 

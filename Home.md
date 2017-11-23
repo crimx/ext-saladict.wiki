@@ -44,7 +44,7 @@
 查词面板钉住后可另外配置查词模式。
 
 
-<h2 id="page-trans">支持**谷歌**和有道**分级**网页翻译</h2>
+<h2 id="page-trans">支持谷歌和有道分级网页翻译</h2>
 
 ![youdao page translation](images/youdao-page.gif)
 

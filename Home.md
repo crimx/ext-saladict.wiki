@@ -161,6 +161,6 @@
 觉得好用的话欢迎给作者买杯咖啡支持开发哦~♥
 
 <div align="center">
-  <img width="300" height="300" src="images/wechat.png">
-  <img width="250" height="250" vspace="50" src="images/alipay.png">
+  <img width="250" height="250" src="images/wechat.png">
+  <img width="250" height="250" src="images/alipay.png">
 </div>

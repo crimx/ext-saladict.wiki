@@ -21,6 +21,16 @@
 - [查词结果支持导出图片](#save-img)
 - [可显示当前页面二维码](#qrcode)
 - [右键并支持更多词典页面直达](#context-menus)
+- [支持开发](#reward)
+
+
+<h2 id="open-setting">打开扩展选项</h2>
+
+入口：
+
+1. 查词面板绿色任务栏上的菜单图标；
+   ![taskbar](images/taskbar.png)
+2. 右击右上方地址栏旁的图标，可看到选项。
 
 
 <h2 id="dicts">多词典支持，英汉、英英、俚语、词源、权威例句、汉语（繁简）、释义分布图、谷歌翻译</h2>
@@ -146,10 +156,11 @@
 在设置页面可配置右键菜单，选择文字之后右击既可调整各个词典。
 
 
-<h2 id="open-setting">打开扩展选项</h2>
+<h2 id="reward">支持开发</h2>
 
-入口：
+觉得好用的话欢迎给作者买杯咖啡支持开发哦~♥
 
-1. 查词面板绿色任务栏上的菜单图标；
-   ![taskbar](images/taskbar.png)
-2. 右击右上方地址栏旁的图标，可看到选项。
+<div align="center">
+  <img width="200" height="200" src="images/wechat.png">
+  <img width="200" height="200" src="images/alipay.png">
+</div>

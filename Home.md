@@ -94,9 +94,9 @@
    ![taskbar](images/taskbar.png)
 2. 右击右上方地址栏旁的图标，可看到相应选项。
 
-编辑记录： 点击黄色浮动小卡片的右上方笔记本图标
+编辑记录：点击黄色浮动小卡片的右上方笔记本图标
 
-![wordcard](images/screen-wordcard.png)
+![wordcard](images/wordcard.gif)
 
 导出记录时可修改导出模板，使用替换符代表生成的内容。导入 ANKI 推荐使用反引号 `` ` `` 作为分隔符。
 

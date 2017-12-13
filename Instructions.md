@@ -1,3 +1,5 @@
+# 初次使用注意事项
+
 感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项。完整的使用说明可以看[这里](https://github.com/crimx/crx-saladict/wiki)。
 
 1. 第三方下载注意对比扩展 ID 是否为 `cdonnmffkdaoajfknoeeecmchibpmkmg` 防止篡改植入恶意代码。

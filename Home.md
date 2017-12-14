@@ -1,6 +1,6 @@
 # Saladict 沙拉查词 - 划词翻译食用方式
 
-安装/下载：<https://www.crimx.com/crx-saladict/>。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
+[谷歌商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg)/[下载链接](https://github.com/crimx/crx-saladict/releases)。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
 
 功能一览：
 

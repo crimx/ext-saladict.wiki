@@ -1,9 +1,5 @@
 # Saladict 沙拉查词 - 划词翻译食用方式
 
-<p align="center">
-  <a href="https://www.crimx.com/crx-saladict/" target="_blank"><img src="https://github.com/crimx/crx-saladict/blob/dev/screen.gif?raw=true" /></a>
-</p>
-
 安装/下载：<https://www.crimx.com/crx-saladict/>。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
 
 功能一览：
@@ -106,9 +102,11 @@
 
 因安全原因，扩展访问不了 Chrome 的 PDF 插件，但得益于 [pdf.js](https://github.com/mozilla/pdf.js)，扩展现自带了一个 PDF 阅读器。
 
-注意：**只能使用以下方式在扩展中打开 PDF，不支持在其它地方打开。且 PDF 如果是扫描的或者是其它图片类型，里面没有文字的都不能划译**。
+默认会让本扩展打开所有 PDF 链接（包括本地路径，如果勾选了“[允许访问文件网址](https://github.com/crimx/crx-saladict/wiki/images/ext-setting.png)”），可在[设置](#open-setting)中关闭。
 
-入口：
+注意：如果 PDF 是扫描的或者是其它图片类型，里面没有文字的都不能划译。
+
+其它入口：
 
 1. 右击右上方地址栏旁的图标，可看到选项。
   - 如果当前页面是 PDF 链接，扩展会加载当前 PDF 链接。

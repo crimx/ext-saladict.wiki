@@ -18,7 +18,7 @@
 - [查词结果支持导出图片](#save-img)
 - [可显示当前页面二维码](#qrcode)
 - [右键并支持更多词典页面直达](#context-menus)
-- [支持开发](#reward)
+- [支持本项目](#reward)
 
 
 <h2 id="open-setting">打开扩展选项</h2>
@@ -178,13 +178,3 @@ Saladict 6 兼容 Vimium ，可以使用快捷键浏览词典。高级使用还�
 <h2 id="context-menus">右键并支持更多词典页面直达</h2>
 
 在设置页面可配置右键菜单，选择文字之后右击既可调整各个词典。
-
-
-<h2 id="reward">支持开发</h2>
-
-用爽了欢迎按上方的 ★Star 以及在[谷歌商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg/reviews)留好评。开发不易，懒癌晚期的作者身残志坚，以惊人的毅力克服病魔贡献代码，真是闻者伤心听者落泪。献出一份爱心，挽救一条生命。为保持本项目持久生命力，请给作者打赏杯咖啡 :coffee: ：
-
-<div align="center">
-  <img width="250" height="250" src="images/wechat.png">
-  <img width="250" height="250" src="images/alipay.png">
-</div>

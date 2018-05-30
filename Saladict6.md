@@ -4,7 +4,7 @@
 
 ![deadpool](http://5b0988e595225.cdn.sohucs.com/images/20180525/30f4a9c5015b409d802ecd56793b1547.jpeg)
 
-在此感谢各位打赏、好评以及反馈问题的朋友。中间遇到几个难题几度放弃，然而被大家监督（催）着实在不好意思怠慢。还好最终柳暗花明，一个不漏全解决啦。谢谢你们让 Salaict 变得更好。这次升级也让 Saladict 不再是一个平凡的扩展。这次，我们~~重新定义了划词翻译~~。不好意思进错片场了，切正题吧。
+在此感谢各位打赏、好评以及反馈问题的朋友。中间遇到几个难题几度放弃，然而被大家监督（催）着实在不好意思怠慢。还好最终柳暗花明，一个不漏全解决啦。谢谢你们让 Saladict 变得更好。这次升级也让 Saladict 不再是一个平凡的扩展。这次，我们~~重新定义了划词翻译~~。不好意思进错片场了，切正题吧。
 
 # 本次更新
 
@@ -23,8 +23,9 @@
 ## 改进
 
 1. 添加生词流畅优化，并列显示查词面板和生词面板，以便输入恰当翻译。
-   ![screen-notebook](https://github.com/crimx/crx-saladict/wiki/images/screen-notebook.png)
+   ![notebook](https://github.com/crimx/crx-saladict/wiki/images/notebook.gif)
 1. 单词管理更加完备，增加排序过滤搜索等常用功能。
+   ![screen-notebook](https://github.com/crimx/crx-saladict/wiki/images/screen-notebook.png)
 1. 设置支持导入导出。
 1. 划词与查词引擎完全重写，鲁棒性更强，交互更加丰富。
 1. 地址栏旁的弹出面板，原来的“关闭划词”开关换成了“对当前页暂时关闭划词”。

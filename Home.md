@@ -4,7 +4,7 @@
 
 功能一览：
 
-- [多词典支持，英汉、英英、俚语、词源、权威例句、汉语（繁简）、释义分布图、谷歌翻译](#dicts)
+- [多词典支持](#dicts)
 - [支持四种划词方式，支持 iframe 划词](#mode)
 - [支持谷歌和有道分级网页翻译](#page-trans)
 - [查词面板可钉住可拖动可输入](#pin)
@@ -13,6 +13,7 @@
 - [支持 PDF 划词](#pdf)
 - [各个词典面板支持个性化调整](#dict-settings)
 - [三按 ctrl 快速查词](#triple-ctrl)
+- [支持 Vimium 全键盘操作](#vimium)
 - [点击图标快速查词](#popup-icon)
 - [查词结果支持导出图片](#save-img)
 - [可显示当前页面二维码](#qrcode)
@@ -27,7 +28,7 @@
 1. 右击右上方地址栏旁的图标，可看到选项。
 2. 扩展管理页面，找到“沙拉查词”，可看到“选项”。
 
-<h2 id="dicts">多词典支持，英汉、英英、俚语、词源、权威例句、汉语（繁简）、释义分布图、谷歌翻译</h2>
+<h2 id="dicts">多词典支持</h2>
 
 高度[可配置](#dict-settings)的多词典支持是本扩展的一个亮点，个人按需配置可以加快查询速度以及提升阅读效率。词典接口一般很稳定，但长时间下来难免会遇到不兼容的更新，如有发现请及时[反馈](https://github.com/crimx/crx-saladict/issues)。
 
@@ -81,22 +82,23 @@
 
 <h2 id="search-history">支持添加生词与记录查词历史</h2>
 
-分别保存约 25,000 条最新记录。注意记录不同步，可以导出文件。
+本扩展支持添加生词与记录查词历史，并提供管理页面。
 
-![notebook](images/notebook.gif)
+![screen-notebook](images/screen-notebook.png)
+
+注意记录不同步，使用系统清理工具可能会将记录一并清除，故请定期导出文件。
 
 入口：
 
-1. 查词面板绿色任务栏上的笔记本图标和时间图标，左击笔记本添加生词，右击进入生词本页面；  
+1. 查词面板绿色任务栏上的心型图标和时间图标，左击笔记本添加生词，右击进入生词本页面；  
    ![taskbar](images/taskbar.png)
 2. 右击右上方地址栏旁的图标，可看到相应选项。
 
-编辑记录：点击黄色浮动小卡片的右上方笔记本图标
+Saladict 6 中，点击心型图标后会并列显示查词面板和编辑面板，以便输入恰当的翻译结果。
 
-![wordcard](images/wordcard.gif)
+![notebook](images/notebook.gif)
 
 导出记录时可修改导出模板，使用替换符代表生成的内容。导入 ANKI 推荐使用反引号 `` ` `` 作为分隔符。
-
 
 <h2 id="pdf">支持 PDF 划词</h2>
 
@@ -139,6 +141,11 @@
   - 开启“**自动查词**”面板将会在出现后马上开始查词；
   - “**出现位置**”可配置 9 个方位。
 
+<h2 id="vimium">支持 Vimium 全键盘操作</h2>
+
+Saladict 6 兼容 Vimium ，可以使用快捷键浏览词典。高级使用还可以结合 Vimium 的 Visual Mode 和 Saladict 的 [快速查词](#triple-ctrl)。
+
+![Vimium](images/screen-vimium.png)
 
 <h2 id="popup-icon">点击图标快速查词</h2>
 
@@ -175,7 +182,7 @@
 
 <h2 id="reward">支持开发</h2>
 
-觉得好用的话欢迎给作者买杯咖啡支持开发哦~♥
+用爽了欢迎按上方的 ★Star 以及在[谷歌商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg/reviews)留好评。开发不易，懒癌晚期的作者身残志坚，以惊人的毅力克服病魔贡献代码，真是闻者伤心听者落泪。献出一份爱心，挽救一条生命。为保持本项目持久生命力，请给作者打赏杯咖啡 :coffee: ：
 
 <div align="center">
   <img width="250" height="250" src="images/wechat.png">

@@ -1,6 +1,6 @@
 # Saladict 沙拉查词 - 划词翻译食用方式
 
-[谷歌商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg)/[下载链接](https://github.com/crimx/crx-saladict/releases)。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
+[Chrome 商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg)/[Firefox 商店](https://addons.mozilla.org/firefox/addon/ext-saladict/)/[直接下载](https://github.com/crimx/crx-saladict/releases)。其他来源请对比扩展 id `cdonnmffkdaoajfknoeeecmchibpmkmg` 以防篡改。
 
 功能一览：
 
@@ -64,7 +64,7 @@
 
 <h2 id="pin">查词面板可钉住可拖动可输入</h2>
 
-![pin panel](images/pin.gif)
+![pin panel](images/pin6.gif)
 
 点击查词面板绿色任务栏上的“图钉”图标即可“钉住”面板，面板不会消失，除非点击面板的“**×**”按钮。
 
@@ -96,7 +96,7 @@
 
 Saladict 6 中，点击心型图标后会并列显示查词面板和编辑面板，以便输入恰当的翻译结果。
 
-![notebook](images/notebook.gif)
+![notebook](images/notebook6.gif)
 
 导出记录时可修改导出模板，使用替换符代表生成的内容。导入 ANKI 推荐使用反引号 `` ` `` 作为分隔符。
 

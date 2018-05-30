@@ -12,9 +12,9 @@
 
 ## 新增
 
-1. Firefox 支持！掌声在哪里！
+1. [Firefox](https://addons.mozilla.org/firefox/addon/ext-saladict/) 支持！掌声在哪里！
 1. 支持全键盘操作！兼容 [Vimium](https://github.com/philc/vimium) 扩展！
-   ![Vimium](images/screen-vimium.png)  
+   ![Vimium](https://github.com/crimx/crx-saladict/wiki/images/screen-vimium.png)  
    能让行动不变者也用上性感的划词翻译是 Saladict6 的一个使命，欢迎对使用效果进行反馈！
 1. 增加了更多常用词典，吐血统一风格，低调使用。
 1. 更多详细设置，语言、字体、面板大小、关闭动画等等。
@@ -23,7 +23,7 @@
 ## 改进
 
 1. 添加生词流畅优化，并列显示查词面板和生词面板，以便输入恰当翻译。
-   ![screen-notebook](images/screen-notebook.png)
+   ![screen-notebook](https://github.com/crimx/crx-saladict/wiki/images/screen-notebook.png)
 1. 单词管理更加完备，增加排序过滤搜索等常用功能。
 1. 设置支持导入导出。
 1. 划词与查词引擎完全重写，鲁棒性更强，交互更加丰富。

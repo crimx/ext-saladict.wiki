@@ -35,7 +35,7 @@
 1. 词典面板双击搜索。见 [#92](https://github.com/crimx/ext-saladict/issues/92) 。
 1. 海词词典。见 [#112](https://github.com/crimx/ext-saladict/issues/112) 。
 1. Howjsay， Wordreference 等维护价值相对不大的词典。
-1. Longman Bussiness 已并入 Lonman 。
+1. Longman Bussiness 已并入 Longman 。
 
 ## 修复问题
 

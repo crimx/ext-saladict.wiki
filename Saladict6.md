@@ -22,7 +22,7 @@
 
 ## 改进
 
-1. 添加生词流畅优化，并列显示查词面板和生词面板，以便输入恰当翻译。
+1. 添加生词流程优化，并列显示查词面板和生词面板，以便输入恰当翻译。
    ![notebook](https://github.com/crimx/crx-saladict/wiki/images/notebook.gif)
 1. 单词管理更加完备，增加排序过滤搜索等常用功能。
    ![screen-notebook](https://github.com/crimx/crx-saladict/wiki/images/screen-notebook.png)

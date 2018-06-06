@@ -52,7 +52,7 @@
 
 ## 导入单词
 
-打开 Anki -> File -> Import 选择文件。
+打开 Anki -> File -> Import 选择文件，导入类型选 `Text separated by tabs or semicolons`。
 
 然后出现 Import 面板。几个选项：
 

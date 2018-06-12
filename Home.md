@@ -13,6 +13,7 @@
 - [支持 PDF 划词](#pdf)
 - [各个词典面板支持个性化调整](#dict-settings)
 - [三按 ctrl 快速查词](#triple-ctrl)
+- [支持快捷键操作](#shortcuts)
 - [支持 Vimium 全键盘操作](#vimium)
 - [点击图标快速查词](#popup-icon)
 - [可显示当前页面二维码](#qrcode)
@@ -139,6 +140,17 @@ Saladict 6 中，点击心型图标后会并列显示查词面板和编辑面板
   - 可选择预先加载的来源，“**剪贴板**”、“**页面划词**”从当前页面上获取单词或者“**无**”不预载；
   - 开启“**自动查词**”面板将会在出现后马上开始查词；
   - “**出现位置**”可配置 9 个方位。
+
+
+<h2 id="shortcuts">支持快捷键操作</h2>
+
+暂时只能在 Chrome 上设置，Firefox 需要等官方支持，见 [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1303384)。
+
+入口：
+
+1. Chrome 扩展管理页面，左上方菜单按钮点开
+2. 或者直接访问 `chrome://extensions/shortcuts`
+
 
 <h2 id="vimium">支持 Vimium 全键盘操作</h2>
 

@@ -22,7 +22,10 @@
   - [三按 ctrl 打开快捷查词](#triple-ctrl)
   - [点击地址栏图标快速查词（可设置快捷键）](#popup-icon)
 - [支持 PDF 划词](#pdf)
-- [支持添加生词与记录查词历史](#search-history)
+- 单词管理
+  - 保存上下文以及翻译，准确理解单词
+  - [支持添加生词](#search-history)
+  - [可保存查词历史](#search-history)
 - [可显示当前页面二维码](#qrcode)
 - [支持本项目](#reward)
 

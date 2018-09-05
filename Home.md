@@ -25,7 +25,9 @@
   - [保存上下文以及翻译，准确理解单词](#search-history)
   - [支持添加生词](#search-history)
   - [可保存查词历史](#search-history)
+- [支持黑白名单](#black-white-list)
 - [支持 PDF 划词](#pdf)
+  - [支持 PDF 黑白名单](#black-white-list)
 - [可显示当前页面二维码](#qrcode)
 - [支持本项目](#reward)
 
@@ -196,6 +198,12 @@ Saladict 6 中，点击心型图标后默认会并列显示查词面板和编辑
 ![notebook](images/notebook.gif)
 
 导出记录时可修改导出模板，使用替换符代表生成的内容。[导出 ANKI](./ANKI) 时推荐使用反引号 `` ` `` 作为分隔符。
+
+
+
+<h2 id="black-white-list">支持黑白名单</h2>
+
+打开[扩展选项](#open-setting)配置。同时支持 PDF 黑白名单。可以匹配特定网页屏蔽拦截。网址支持[匹配模式](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/Match_patterns#%E8%8C%83%E4%BE%8B)。
 
 
 

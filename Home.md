@@ -213,6 +213,8 @@ Saladict 6 中，点击心型图标后默认会并列显示查词面板和编辑
 
 默认会让本扩展打开所有 PDF 链接（包括本地路径，如果勾选了“[允许访问文件网址](https://github.com/crimx/crx-saladict/wiki/images/ext-setting.png)”），可在[设置](#open-setting)中关闭。
 
+Firefox 目前不支持本地路径拦截，可以在 Saladict 的 PDF 页面中按右上方的按钮打开本地文件。
+
 注意：如果 PDF 是扫描的或者是其它图片类型，里面没有文字的都不能划译。
 
 其它入口：

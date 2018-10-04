@@ -1,6 +1,6 @@
 # Saladict 沙拉查词 - 划词翻译食用方式
 
-[Chrome 商店](https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg?hl=en) / [Firefox 商店](https://addons.mozilla.org/firefox/addon/ext-saladict/) 墙内可用 [Chrome Extension Downloader](https://chrome-extension-downloader.com/) / [ChromeFor](https://www.chromefor.com/?s=saladict)
+下载[最新发布版本](https://github.com/crimx/ext-saladict/releases)。
 
 功能一览：
 

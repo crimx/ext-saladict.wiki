@@ -3,7 +3,7 @@
 感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项。完整的使用说明可以看[这里](https://github.com/crimx/crx-saladict/wiki)。
 
 1. Chrome 在第三方下载注意对比扩展 ID 是否为 `cdonnmffkdaoajfknoeeecmchibpmkmg` 防止篡改植入恶意代码。
-1. 扩展不能在谷歌商店页面以及其它扩展的页面使用，这时可以用地址栏旁边的图标打开查词面板。
+1. 因浏览器安全策略，扩展不能在谷歌商店页面以及其它扩展的页面使用，这时可以用地址栏旁边的图标打开查词面板。
 1. 墙内的朋友可以在设置中对谷歌翻译词典设置“优先使用 google.cn”。
 1. 点击 PDF 链接默认会用本扩展打开，可在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)中关闭。关闭了依然可以使用右键的方式[打开 PDF](https://github.com/crimx/crx-saladict/wiki#pdf)。**另外注意 PDF 是没有语义的，只负责保持样式一致。所以如果 PDF 划词显示不正确请先自行复制一遍原文粘贴到纯文本编辑器上看看是不是 PDF 的问题。**
 1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)。

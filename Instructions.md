@@ -10,5 +10,5 @@
 1. 私隐原因查词记录默认关闭，请在设置手动开启。
 1. 希望自动打开本地 PDF 链接或者对本地的网页划词翻译请在扩展管理页面 `chrome://extensions/?id=cdonnmffkdaoajfknoeeecmchibpmkmg` 勾选“允许访问文件网址”。
   ![extension settings](https://github.com/crimx/crx-saladict/wiki/images/ext-setting.png)
-1. 据 #256 新版 Opera 需要勾选才能让扩展访问搜索页。
+1. 据 [#256](https://github.com/crimx/ext-saladict/issues/256) 新版 Opera 需要勾选才能让扩展访问搜索页。
 1. 使用过程中有什么问题请到[这里](https://github.com/crimx/crx-saladict/issues)来反馈。

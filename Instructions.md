@@ -6,7 +6,7 @@
 
 1. 希望自动打开本地 PDF 链接或者对本地的网页划词翻译请在扩展管理页面勾选“允许访问文件网址”。 
 1. 墙内的朋友可以在设置中对谷歌翻译词典设置“优先使用 google.cn”。
-1. 私隐原因查词记录默认关闭，请在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)手动开启。
+1. 私隐原因查词记录默认关闭，如有需要请在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)手动开启。
 1. 点击 PDF 链接默认会用本扩展打开，可在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)中关闭。关闭了依然可以使用右键的方式[打开 PDF](https://github.com/crimx/crx-saladict/wiki#pdf)。
 1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)。
 

@@ -16,12 +16,12 @@
 1. “直接查词”与鼠标“悬浮取词”一起启用时，要配合[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)开启关闭。否则将发现鼠标不能选词。
 1. 注意 PDF 是没有语义的，只负责保持样式一致。所以如果发现一些 PDF 文件划词显示不正确，如空格都没了，或者段落没有断行，这些都是正常现象。
 1. 不能响应浏览器以外的划词。另外 Saladict 有[独立窗口](https://github.com/crimx/ext-saladict/wiki#triple-ctrl)的面板。
-1. Chrome APP 已在除 Chrome OS 的平台被抛弃，故不会再作实现。
 
 ### Chrome
 
 1. Chrome crx 在第三方下载注意对比扩展 ID 是否为 `cdonnmffkdaoajfknoeeecmchibpmkmg` 防止下载了盗版被篡改植入恶意代码。
 1. 如果需要访问其它扩展页面，打开 `chrome://flags/#extensions-on-chrome-urls` 并启用该选项。注意这同时也给予了其它扩展访问其它扩展页面的权限，风险自行定夺。
+1. Chrome APP 已在除 Chrome OS 的平台被抛弃，故不会再作实现。
 
 ### Firefox
 

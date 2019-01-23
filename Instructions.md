@@ -2,7 +2,7 @@
 
 感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项，以免产生不必要的问题。完整的使用说明可以看[这里](https://github.com/crimx/crx-saladict/wiki)。
 
-:rotating_light: 请注意在 [Saladict 建议的平台](https://github.com/crimx/ext-saladict/releases)安装，以免安装了盗版被植入恶意代码。见「[耻辱墙](https://github.com/crimx/ext-saladict/wiki/Wall-Of-Shame)」。
+:rotating_light: 请注意在 [Saladict 建议的平台](https://github.com/crimx/ext-saladict/releases)安装，以免安装了盗版被植入恶意代码。见「[盗版黑名单](https://github.com/crimx/ext-saladict/wiki/Wall-Of-Shame)」。
 
 ### 预设
 

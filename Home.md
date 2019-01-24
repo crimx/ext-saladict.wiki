@@ -140,7 +140,7 @@
 
 <h2 id="shortcuts">支持快捷键操作</h2>
 
-暂时只能在 Chrome 上设置，Firefox 需要等官方支持，见 [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1303384)。
+暂时只能在 Chrome 上设置，Firefox 将在 Firefox 66 支持，见 [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1303384)。
 
 其中 Chrome 设置快捷键里 “激活该扩展程序” 代表点击地址栏旁的图标。
 

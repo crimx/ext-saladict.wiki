@@ -144,6 +144,8 @@
 
 其中 Chrome 设置快捷键里 “激活该扩展程序” 代表点击地址栏旁的图标。
 
+（对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。）
+
 入口：
 
 1. Chrome 扩展管理页面，左上方菜单按钮点开

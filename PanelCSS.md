@@ -2,6 +2,8 @@
 
 自 v6.27.0 开始 Saladict 支持自定义面板样式，方便配合其它色系。
 
+复制代码到「设置 -> 查词面板 -> 自定义查词面板样式」即可。
+
 有能力写 CSS 的欢迎分享更多例子帮助大家。
 
 1. 简单的全黑色
@@ -13,5 +15,8 @@
    }
    .saladict-DictPanel .panel-DictItem_Header::after {
      display: none;
+   }
+   .saladict-DictPanel .panel-DictItem_FoldMask {
+     opacity: 0.1;
    }
    ```

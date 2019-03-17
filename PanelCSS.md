@@ -19,11 +19,11 @@
 .saladict-DictPanel .panel-DictItem_FoldMask {
   opacity: 0.1;
 }
-.saladict-DictPanel  .panel-MtaBox textarea {
+.saladict-DictPanel .panel-MtaBox textarea {
   background: black;
   color: #777;
 }
-.saladict-DictPanel  .panel-MtaBoxBtn_Arrow {
+.saladict-DictPanel .panel-MtaBoxBtn_Arrow {
   fill: #fff;
 }
 ```

@@ -1,6 +1,6 @@
 # :warning:（重要）初次使用注意事项！！！
 
-感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项，以免产生不必要的问题。完整的使用说明可以看[这里](https://github.com/crimx/crx-saladict/wiki)。
+感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项，以免产生不必要的问题。另外还有[完整使用说明](https://github.com/crimx/crx-saladict/wiki)和[常见问题及答复](https://github.com/crimx/ext-saladict/wiki/Q&A)。
 
 :rotating_light: 如果在[官方平台](https://github.com/crimx/ext-saladict/releases)以外下载安装，请注意在浏览器扩展管理页面查看本扩展的 ID，Firefox 为 `saladict@crimx.com`，其它浏览器均为 `cdonnmffkdaoajfknoeeecmchibpmkmg`，以免安装了盗版被植入恶意代码。见「[盗版黑名单](https://github.com/crimx/ext-saladict/wiki/Wall-Of-Shame)」。
 

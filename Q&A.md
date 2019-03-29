@@ -42,6 +42,10 @@
 
 答：Saladict 的设计是将不同的词典来源用精炼的、统一的、并列的风格显示，代码的架构对这方面做了很大的优化。没有编程能力的用户很难进行添加，且这样的功能使用频率也不会很高，不值得花费大量精力实现；而有编程能力的用户完全可以向这个开源项目提交代码，PR 是非常欢迎的。添加词典的过程已解耦，文档见[这里](https://github.com/crimx/ext-saladict/blob/dev/CONTRIBUTING.md)。
 
+### 问：能否实现 Chrome App 。
+
+答：见[官方声明](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)，Chrome App 已在逐步淘汰的过程中，故不再做实现。
+
 ### 问：能否添加图像识别查词功能。
 
 答：此功能花哨大于实用，Saladcit 的作者没有时间实现实用性低的功能。

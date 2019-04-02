@@ -3,4 +3,4 @@
 * [常见问题及答复](https://github.com/crimx/ext-saladict/wiki/Q&A)
 * [配合 Anki 使用](https://github.com/crimx/ext-saladict/wiki/ANKI)
 * [面板自定义样式](https://github.com/crimx/ext-saladict/wiki/PanelCSS)
-* [盗版黑名单](https://github.com/crimx/ext-saladict/wiki/Wall-Of-Shame)
+* [克隆版名单](https://github.com/crimx/ext-saladict/wiki/Clones)

@@ -26,7 +26,7 @@
 
 答：可以在 Saladict 设置关闭 PDF 拦截或者将该网站加入 PDF 黑名单。见初次安装时弹出的[注意事项](https://github.com/crimx/ext-saladict/wiki/Instructions)及[使用说明](https://github.com/crimx/ext-saladict/wiki#pdf)。
 
-### 问：可不可以增加 PDF 编辑类功能，如做笔记、划线标记等。
+### 问：可不可以增加 PDF 阅读器功能，如做笔记、划线标记、夜间模式等。
 
 答：PDF 阅读器用的是 [PDF.js](https://mozilla.github.io/pdf.js/) 自带的阅读器，如果需要其它功能可前往该项目反馈。
 

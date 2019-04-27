@@ -44,7 +44,7 @@
 
 ### 问：能否添加背单词功能。
 
-答：市面上已有不少优秀的记忆软件（如 [Anki](https://github.com/crimx/ext-saladict/wiki/ANKI)），重复劳动不是 Saladict 的宗旨，故不做实现。
+答：市面上已有不少优秀的记忆软件（如 [Anki](https://github.com/crimx/ext-saladict/wiki/ANKI)），重复劳动不是 Saladict 的宗旨，故不做实现，请自行导出到专门的软件中背。
 
 ### 问：查词面板能否自动消失。
 

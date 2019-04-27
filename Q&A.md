@@ -36,7 +36,7 @@
 
 ### 问：添加生词可不可以加入单词翻译（而不是翻译整句上下文）。
 
-答：得到准确的单词翻译需要通过自然语言处理（NLP）引擎分析上下文，目前还不能在扩展中实现。如果随便放一个翻译或者全部释义都放上，那么这个行为是无意义的，Saladcit 是一款实用的扩展，不考虑实现 [checklist features](#checklist-features)。
+答：得到准确的单词翻译需要通过自然语言处理（NLP）引擎分析上下文，目前还不能在扩展中实现。如果随便放一个翻译或者全部释义都放上，那么这个行为是无意义的，Saladcit 是一款实用的扩展，不考虑实现 checklist features<sup id="a1">[1](#f1)</sup>。
 
 ### 问：能否让用户自定义添加词典。
 
@@ -48,7 +48,7 @@
 
 ### 问：查词面板能否自动消失。
 
-答：此功能弊大于利，在作者看来亦属于 [checklist feature](#checklist-features)。自动消失一般用在轻度查词上，而 Saladict 是为深度查词而生。如果是少量查词，那么是否自动消失关系不大，如果是大量查词，那么建议开启固定面板或唤出侧边栏布局的快捷查词。
+答：此功能弊大于利，在作者看来亦属于 checklist feature<sup id="a1">[1](#f1)</sup>。自动消失一般用在轻度查词上，而 Saladict 是为深度查词而生。如果是少量查词，那么是否自动消失关系不大，如果是大量查词，那么建议开启固定面板或唤出侧边栏布局的快捷查词。
 
 ### 问：能否实现 Chrome App 。
 
@@ -56,9 +56,10 @@
 
 ### 问：能否添加图像识别查词功能。
 
-答：此功能花哨大于实用，Saladcit 是一款实用的扩展，不考虑实现 [checklist features](#checklist-features)。
+答：此功能花哨大于实用，Saladcit 是一款实用的扩展，不考虑实现 checklist features<sup id="a1">[1](#f1)</sup>。
 
+----
 
 注：
 
-- <strong id="checklist-features">Checklist features</strong> 源自 *The Art of Unix Programming* 一书，指只因为能够实现而实现的功能，实际上并不实用。
+1. <a id="f1">Checklist features</a> 源自 *The Art of Unix Programming* 一书，指只因为能够实现而实现的功能，实际上并不实用。[↩](#a1)

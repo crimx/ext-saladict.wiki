@@ -21,7 +21,6 @@
 
 ### Chrome
 
-1. Chrome crx 在第三方下载注意对比扩展 ID 是否为 `cdonnmffkdaoajfknoeeecmchibpmkmg` 防止下载了盗版被篡改植入恶意代码。
 1. 如果需要访问其它扩展页面，打开 `chrome://flags/#extensions-on-chrome-urls` 并启用该选项。注意这同时也给予了其它扩展访问其它扩展页面的权限，风险自行定夺。
 1. Chrome APP 已在除 Chrome OS 的平台被抛弃，故不会再作实现。
 

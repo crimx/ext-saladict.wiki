@@ -16,7 +16,7 @@
 1. 因浏览器安全策略，扩展**不能**在谷歌/火狐商店页面以及其它扩展的页面使用，这时可以用快捷键或者地址栏旁边的图标打开查词面板。
 1. “直接查词”与鼠标“悬浮取词”一起启用时，要配合[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)开启关闭。否则将发现鼠标不能选词。
 1. 注意 PDF 是没有语义的，只负责保持样式一致。所以如果发现一些 PDF 文件划词显示不正确，如空格都没了，或者段落没有断行，这些都是正常现象。
-1. 一般不能响应浏览器以外的划词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。。
+1. 一般不能响应浏览器以外的划词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。
 1. 另外 Saladict 有[独立窗口](https://github.com/crimx/ext-saladict/wiki#triple-ctrl)的面板。
 
 ### Chrome

@@ -145,7 +145,11 @@ Chrome 都支持，在扩展管理页面的左上方点开菜单按钮可看到�
 
 Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮设置按钮点开最底 `Manage Extension Shortcuts`。
 
-（对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。）
+对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。
+
+另外，通过 WGestures 配置鼠标手势也可以达到这个效果，见 @990721830 的[分享](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772)。
+
+![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
 
 
 <h2 id="vimium">支持 Vimium 全键盘操作</h2>

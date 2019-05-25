@@ -9,7 +9,9 @@
 1. 希望自动打开本地 PDF 链接或者对本地的网页划词翻译请在扩展管理页面勾选“允许访问文件网址”。 
 1. 私隐原因查词记录默认关闭，如有需要请在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)手动开启。
 1. 点击 PDF 链接默认会用本扩展打开，可在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)中关闭。关闭了依然可以使用右键或[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)的方式[打开 PDF](https://github.com/crimx/crx-saladict/wiki#pdf)。**亦可对部分网站[设置 PDF 黑名单](https://github.com/crimx/ext-saladict/wiki#black-white-list)**。
-1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)。
+1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)，同时支持浏览器外划词（结合其它工具）。
+
+![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
 
 ### 局限性
 

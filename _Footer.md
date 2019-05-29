@@ -6,7 +6,7 @@
 
 如果你希望支持这个项目长久持续开发下去并保持维护以及更新各个词典和功能，请随喜打赏 :coffee: 给作者回血。也欢迎支付宝搜索 `514220641` 薅红包，拿到的红包亦可用于打赏！
 
-<h4 align="center">通过 <a href="https://www.patreon.com/saladict" target="_blank">Patreon</a> 或国内的 <a href="https://afdian.net/@crimx" target="_blank">爱发电</a> 定期请我喝咖啡</h4>
+<h4 align="center">通过 <a href="https://www.patreon.com/saladict" target="_blank">Patreon</a> 或 <a href="https://afdian.net/@crimx" target="_blank">爱发电</a> 定期请我喝咖啡</h4>
 
 <div align="center">
   <a href="https://www.patreon.com/saladict" target="_blank"><img height="50" src="https://github.com/crimx/crx-saladict/wiki/images/patreon.png" alt="patreon saladict"></a>

@@ -6,7 +6,17 @@
 
 如果你希望支持这个项目长久持续开发下去并保持维护以及更新各个词典和功能，请随喜打赏 :coffee: 给作者回血。也欢迎支付宝搜索 `514220641` 薅红包，拿到的红包亦可用于打赏！
 
+<h4 align="center">通过 Patreon 定期请我喝咖啡</h4>
+
 <div align="center">
-  <img height="200" src="https://github.com/crimx/crx-saladict/wiki/images/wechat.png">
-  <img height="200" src="https://github.com/crimx/crx-saladict/wiki/images/alipay.png">
+  <a href="https://www.patreon.com/saladict" target="_blank"><img src="https://c5.patreon.com/external/logo/become_a_patron_button.png" alt="patreon saladict"></a>
+</div>
+
+<br>
+
+<h4 align="center">通过微信或支付宝扫码打赏</h4>
+
+<div align="center">
+  <img height="200" src="https://github.com/crimx/crx-saladict/wiki/images/wechat.png" alt="wechat qrcode">
+  <img height="200" src="https://github.com/crimx/crx-saladict/wiki/images/alipay.png" alt="alipay qrcode">
 </div>

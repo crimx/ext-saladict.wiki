@@ -157,7 +157,7 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 
 对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。
 
-![Quicker](https://files.getquicker.net/_actionDemos/42abae81-ed41-4f16-269a-08d668af12c8/testgif2.gif)
+![Quicker](images/quicker.gif)
 
 另外，通过 WGestures 配置鼠标手势也可以达到这个效果，见 @990721830 的[分享](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772)。
 

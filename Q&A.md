@@ -56,7 +56,7 @@
 
 ### 问：能否在 Windows/Mac/Linux/iOS/Android 平台上实现原生版本的 Saladict。
 
-答：因版权原因，暂不考虑实现。桌面上响应浏览器外划词可参考[「设置」](https://github.com/crimx/ext-saladict/wiki#shortcuts)。
+答：因版权和时间精力等原因，暂不考虑实现。桌面上响应浏览器外划词可参考[「设置」](https://github.com/crimx/ext-saladict/wiki#shortcuts)。开发与维护 Saladict 已经占用了作者不少时间，欢迎[支持](https://github.com/crimx/ext-saladict/wiki#wiki-footer)项目持续发展。
 
 ### 问：能否实现 Chrome App 。
 

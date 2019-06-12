@@ -54,6 +54,10 @@
 
 答：此功能弊大于利，在作者看来亦属于 checklist feature<a href="#f1"><sup>1</sup></a>。自动消失一般用在轻度查词上，而 Saladict 是为深度查词而生。如果是少量查词，那么是否自动消失关系不大，如果是大量查词，那么建议开启固定面板或唤出侧边栏布局的快捷查词。
 
+### 问：能否在 Windows/Mac/Linux/iOS/Android 平台上实现原生版本的 Saladict。
+
+答：因版权原因，暂不考虑实现。桌面上响应浏览器外划词可参考[「设置」](https://github.com/crimx/ext-saladict/wiki#shortcuts)。
+
 ### 问：能否实现 Chrome App 。
 
 答：见[官方声明](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)，Chrome App 已在逐步淘汰的过程中，故不再做实现。

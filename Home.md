@@ -21,7 +21,7 @@
 - 全键盘操作亦可
   - [支持设置浏览器快捷键](#shortcuts)
   - [兼容 Vimium 全键盘操作](#vimium)
-  - [三按 ctrl 打开快捷查词](#triple-ctrl)
+  - [支持独立窗口快捷查词](#triple-ctrl)
   - [点击地址栏图标快速查词（可设置快捷键）](#popup-icon)
 - 单词管理
   - [保存上下文以及翻译，准确理解单词](#search-history)
@@ -157,6 +157,8 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 
 对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。
 
+![Quicker](https://files.getquicker.net/_actionDemos/42abae81-ed41-4f16-269a-08d668af12c8/testgif2.gif)
+
 另外，通过 WGestures 配置鼠标手势也可以达到这个效果，见 @990721830 的[分享](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772)。
 
 ![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
@@ -170,13 +172,13 @@ Saladict 6 兼容 Vimium ，可以使用快捷键浏览词典。高级使用还�
 
 
 
-<h2 id="triple-ctrl">三按 ctrl 快速查词</h2>
+<h2 id="triple-ctrl">支持独立窗口快捷查词</h2>
 
-三按 ctrl 即可跳出查词面板，自动获取剪贴板数据，按下回车即可搜索。
+三按 ctrl （或设置其它快捷键）即可跳出快捷查词面板。可设置自动获取剪贴板数据以及自动查词。
 
 面板默认是独立窗口，配合浏览器[全局快捷键](#shortcuts)可随时调出来，非常方便。
 
-搭配 Quicker 触发全局快捷键可实现浏览器外划词翻译，见这位朋友分享的[教程](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)。
+可在设置中配置响应主页面划词，若要响应浏览器外划词，见[快捷键设置](#shortcuts)。
 
 - [打开扩展选项](#open-setting)；
 - “**快捷查词**”配置快捷查词

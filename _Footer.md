@@ -16,6 +16,7 @@
 <br>
 
 <h4 align="center">通过微信或支付宝扫码打赏</h4>
+<div>(请勿在此反馈问题，无法回复)</div>
 
 <div align="center">
   <img height="200" src="https://github.com/crimx/crx-saladict/wiki/images/wechat.png" alt="wechat qrcode">

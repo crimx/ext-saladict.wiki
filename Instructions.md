@@ -1,5 +1,11 @@
 # :warning:（重要）初次使用注意事项！！！
 
+-----
+
+**Chrome 76 有 bug 导致部分扩展会出现随机崩溃， 目前要么回退到 75 要么先禁用本扩展等待修复。请订阅 [#432](https://github.com/crimx/ext-saladict/issues/432) 我会第一时间分享消息。**
+
+-----
+
 感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项，以免产生不必要的问题。另外还有[完整使用说明](https://github.com/crimx/crx-saladict/wiki)和[常见问题及答复](https://github.com/crimx/ext-saladict/wiki/Q&A)。
 
 :rotating_light: 如果在[官方平台](https://github.com/crimx/ext-saladict/releases)以外下载安装，请注意在浏览器扩展管理页面查看本扩展的 ID，Firefox 为 `saladict@crimx.com`，其它浏览器均为 `cdonnmffkdaoajfknoeeecmchibpmkmg`，安装了其它版本有可能被植入恶意代码，见「[克隆版名单](https://github.com/crimx/ext-saladict/wiki/Clones)」。

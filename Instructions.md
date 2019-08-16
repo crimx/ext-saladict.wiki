@@ -2,7 +2,7 @@
 
 -----
 
-**Chrome 76 有 bug 导致部分扩展会出现随机崩溃， 目前要么回退到 75 要么先禁用本扩展等待修复。请订阅 [#432](https://github.com/crimx/ext-saladict/issues/432) 我会第一时间分享消息。**
+**Chrome 76 有 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖，目前要么回退到 75 要么先禁用本扩展等待修复。请订阅 [#432](https://github.com/crimx/ext-saladict/issues/432) 我会第一时间分享消息。**
 
 -----
 

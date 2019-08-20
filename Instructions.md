@@ -2,7 +2,9 @@
 
 -----
 
-**Chrome 76 有 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖，目前要么回退到 75 要么先禁用本扩展等待修复。请订阅 [#432](https://github.com/crimx/ext-saladict/issues/432) 我会第一时间分享消息。**
+**Chrome 76 有 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖，打开 `chrome://flags/`，将 `Extension Content Verification` 的 `Default` 改为 `Bootstrap` （非强制）。**
+
+**这个只是临时方案，等 Chrome 修复了我会第一时间在 [#432](https://github.com/crimx/ext-saladict/issues/432) 分享。可以点击该页面右边的 <kbd>Subscribe</kbd> 订阅邮件通知。**
 
 -----
 

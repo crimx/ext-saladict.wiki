@@ -233,7 +233,7 @@ Saladict 6 中，点击心型图标后默认会并列显示查词面板和编辑
 
 <h2 id="pdf">支持 PDF 划词</h2>
 
-因安全原因，扩展访问不了 Chrome 的 PDF 插件，但得益于 [pdf.js](https://github.com/mozilla/pdf.js)，扩展现自带了一个 PDF 阅读器。
+因安全原因，扩展访问不了浏览器的 PDF 插件，但得益于 [pdf.js](https://github.com/mozilla/pdf.js)，扩展现自带了一个 PDF 阅读器。
 
 默认会让本扩展打开所有 PDF 链接（包括本地路径，如果勾选了“[允许访问文件网址](https://github.com/crimx/crx-saladict/wiki/images/ext-setting.png)”），可在[设置](#open-setting)中关闭。
 

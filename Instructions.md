@@ -4,8 +4,6 @@
 
 **Chrome 76 77 78 均存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请禁用扩展，等 Chrome 修复发布了我会第一时间在 [#432](https://github.com/crimx/ext-saladict/issues/432) 分享。可以点击该页面右边的 <kbd>Subscribe</kbd> 订阅邮件通知。**
 
-![](https://user-images.githubusercontent.com/6882794/63321626-e26ce500-c353-11e9-81e6-d78520284b6f.png)
-
 -----
 
 感谢使用沙拉查词！这里列举了一些初次使用需要注意的事项，以免产生不必要的问题。另外还有[完整使用说明](https://github.com/crimx/crx-saladict/wiki)和[常见问题及答复](https://github.com/crimx/ext-saladict/wiki/Q&A)。

@@ -1,5 +1,4 @@
 # :warning:（重要）初次使用注意事项！！！
-#f fdsfsdf sf 
 -----
 
 **Chrome 76 77 78 均存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请禁用扩展，等 Chrome 修复发布了我会第一时间在 [#432](https://github.com/crimx/ext-saladict/issues/432) 分享。可以点击该页面右边的 <kbd>Subscribe</kbd> 订阅邮件通知。**
@@ -37,9 +36,6 @@
 1. 如果点击地址栏旁的图标打开，发现查词面板溢出了，请把 Saladict 图标从二级菜单中拖出来。
 
 ### Opera
-
-
-
 
 1. 据 [#256](https://github.com/crimx/ext-saladict/issues/256) 新版 Opera 需要勾选才能让扩展访问搜索页。
 

@@ -38,6 +38,9 @@
 
 ### Opera
 
+
+
+
 1. 据 [#256](https://github.com/crimx/ext-saladict/issues/256) 新版 Opera 需要勾选才能让扩展访问搜索页。
 
 

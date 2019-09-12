@@ -1,7 +1,7 @@
 # :warning:（重要）初次使用注意事项！！！
 -----
 
-**Chrome 76 77 78 均存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请禁用扩展，等 Chrome 修复发布了我会第一时间在 [#432](https://github.com/crimx/ext-saladict/issues/432) 分享。可以点击该页面右边的 <kbd>Subscribe</kbd> 订阅邮件通知。**
+**Chrome 76 存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请更新到 Chrome 77。**
 
 -----
 

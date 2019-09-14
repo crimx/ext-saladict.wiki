@@ -155,11 +155,17 @@ Chrome 都支持，在扩展管理页面的左上方点开菜单按钮可看到�
 
 Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮设置按钮点开最底 `Manage Extension Shortcuts`。
 
-对于浏览器以外的选词，有人[分享](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8)了一个方法，在 Windows 平台结合 Quicker 调用 Saladict。
+对于浏览器以外的选词，
+
+在 Windows 平台可以结合 [Quicker](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8) 调用 Saladict。
 
 ![Quicker](images/quicker.gif)
 
-另外，通过 WGestures 配置鼠标手势也可以达到这个效果，见 @990721830 的[分享](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772)。
+在 MacOS 平台可以结合 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
+
+![Popclip](https://user-images.githubusercontent.com/51223743/64909399-0c8ca980-d73e-11e9-965d-a413e586c911.png)
+
+另外还可以通过 [WGestures](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772) 配置鼠标手势调用 Saladict。
 
 ![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
 

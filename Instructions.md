@@ -14,9 +14,13 @@
 1. 希望自动打开本地 PDF 链接或者对本地的网页划词翻译请在扩展管理页面勾选“允许访问文件网址”。 
 1. 私隐原因查词记录默认关闭，如有需要请在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)手动开启。
 1. 点击 PDF 链接默认会用本扩展打开，可在[设置](https://github.com/crimx/crx-saladict/wiki#open-setting)中关闭。关闭了依然可以使用右键或[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)的方式[打开 PDF](https://github.com/crimx/crx-saladict/wiki#pdf)。**亦可对部分网站[设置 PDF 黑名单](https://github.com/crimx/ext-saladict/wiki#black-white-list)**。
-1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)，同时支持浏览器外划词（结合其它工具）。下图为 @990721830 的分享：
-
-![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
+1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)，对于浏览器以外的选词，
+   - 在 Windows 平台可以结合 [Quicker](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8) 调用 Saladict。
+     ![Quicker](https://github.com/crimx/ext-saladict/wiki/images/quicker.gif)
+   - 在 MacOS 平台可以结合 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
+     ![Popclip](https://user-images.githubusercontent.com/51223743/64909399-0c8ca980-d73e-11e9-965d-a413e586c911.png)
+   - 另外还可以通过 [WGestures](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772) 配置鼠标手势调用 Saladict。
+     ![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
 
 ### 局限性
 

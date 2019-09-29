@@ -20,7 +20,6 @@
   - [每个情境模式下设置相互独立，快速切换](#profile)
 - 全键盘操作亦可
   - [支持设置浏览器快捷键](#shortcuts)
-  - [兼容 Vimium 全键盘操作](#vimium)
   - [支持独立窗口快捷查词](#triple-ctrl)
   - [点击地址栏图标快速查词（可设置快捷键）](#popup-icon)
 - 单词管理
@@ -168,13 +167,6 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 另外还可以通过 [WGestures](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772) 配置鼠标手势调用 Saladict。
 
 ![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)
-
-
-<h2 id="vimium">支持 Vimium 全键盘操作</h2>
-
-Saladict 6 兼容 Vimium ，可以使用快捷键浏览词典。高级使用还可以结合 Vimium 的 Visual Mode 和 Saladict 的 [快捷查词](#triple-ctrl)。
-
-![Vimium](images/screen-vimium.png)
 
 
 

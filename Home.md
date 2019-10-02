@@ -160,6 +160,8 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 
 ![Quicker](images/quicker.gif)
 
+OCR 图像识别查词参考 [#493](https://github.com/crimx/ext-saladict/issues/493) 。
+
 在 MacOS 平台可以结合 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
 
 ![Popclip](https://user-images.githubusercontent.com/51223743/64909399-0c8ca980-d73e-11e9-965d-a413e586c911.png)
@@ -176,7 +178,7 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 
 面板默认是独立窗口，配合浏览器[全局快捷键](#shortcuts)可随时调出来，非常方便。
 
-点击菜单栏「钉住按钮」可以控制查词时独立窗口是否占焦点。
+点击菜单栏「钉住按钮」可以控制查词时独立窗口是否占焦点（跳到最前）。注意这里不是“保持最前”因为浏览器没有提供这个接口。
 
 可在设置中配置响应主页面划词，若要响应浏览器外划词，见[快捷键设置](#shortcuts)。
 

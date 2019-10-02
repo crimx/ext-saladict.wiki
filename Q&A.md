@@ -70,9 +70,9 @@
 
 答：见[官方声明](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)，Chrome App 已在逐步淘汰的过程中，故不再做实现。
 
-### 问：能否添加图像识别查词功能。
+### 问：能否添加 OCR 图像识别查词功能。
 
-答：此功能覆盖到的场景实在太少，从性价比角度考虑没有实现的必要，有人愿意实现 PR 十分欢迎。
+答：参考 [#493](https://github.com/crimx/ext-saladict/issues/493) 。
 
 ----
 

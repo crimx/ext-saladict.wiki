@@ -9,21 +9,5 @@
 ## 简单的全黑色
 
 ```css
-.saladict-DictPanel .panel-DictContainer,
-.saladict-DictPanel .panel-DictItem_Header {
-  background: black;
-}
-.saladict-DictPanel .panel-DictItem_Header::after {
-  display: none;
-}
-.saladict-DictPanel .panel-DictItem_FoldMask {
-  opacity: 0.1;
-}
-.saladict-DictPanel .panel-MtaBox textarea {
-  background: black;
-  color: #777;
-}
-.saladict-DictPanel .panel-MtaBoxBtn_Arrow {
-  fill: #fff;
-}
+
 ```

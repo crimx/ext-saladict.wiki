@@ -162,7 +162,9 @@ Firefox 66 开始支持，在扩展管理页面 `about:addons` 上方的齿轮�
 
 OCR 图像识别查词参考 [#493](https://github.com/crimx/ext-saladict/issues/493) 。
 
-在 MacOS 平台可以结合 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
+在 MacOS 平台可以结合 [Alfred Workflows](https://github.com/crimx/ext-saladict/issues/509) 或者 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
+
+![Alfred Workflows](https://user-images.githubusercontent.com/8779091/66549946-004a0f80-eb77-11e9-9691-c99e72e2bc69.png)
 
 ![Popclip](https://user-images.githubusercontent.com/51223743/64909399-0c8ca980-d73e-11e9-965d-a413e586c911.png)
 

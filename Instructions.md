@@ -1,7 +1,7 @@
 # :warning:（重要）初次使用注意事项！！！
 -----
 
-**Chrome 76 存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请更新到 Chrome 77。**
+**Chrome 76 存在 bug 导致部分扩展会出现随机崩溃， 如果不幸中奖请更新到 Chrome 77 或之后的版本。**
 
 -----
 
@@ -17,7 +17,7 @@
 1. 部分功能支持设置[快捷键](https://github.com/crimx/ext-saladict/wiki#shortcuts)，对于浏览器以外的选词，
    - 在 Windows 平台可以结合 [Quicker](https://getquicker.net/Sharedaction?code=42abae81-ed41-4f16-269a-08d668af12c8) 调用 Saladict。
      ![Quicker](https://github.com/crimx/ext-saladict/wiki/images/quicker.gif)
-   - 在 MacOS 平台可以结合 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
+   - 在 MacOS 平台可以结合 [Alfred Workflows](https://github.com/crimx/ext-saladict/issues/509) 或 [Popclip](https://github.com/crimx/ext-saladict/issues/463) 调用 Saladict。
      ![Popclip](https://user-images.githubusercontent.com/51223743/64909399-0c8ca980-d73e-11e9-965d-a413e586c911.png)
    - 另外还可以通过 [WGestures](https://github.com/crimx/ext-saladict/issues/366#issuecomment-495828772) 配置鼠标手势调用 Saladict。
      ![WGestures](https://user-images.githubusercontent.com/25548230/58363445-c8e40a80-7ed6-11e9-8c30-83824e64a8f2.gif)

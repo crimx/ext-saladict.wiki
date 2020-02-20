@@ -6,8 +6,22 @@
 
 有能力写 CSS 的欢迎分享更多例子帮助大家。
 
-## 简单的全黑色
+## 修改全局色系（注意沙拉查词自带黑暗模式开关）
 
 ```css
+.dictPanel-Root {
+  --color-brand: #218c74 !important;
+  --color-background: #222 !important;
+  --color-rgb-background: 34, 34, 34 !important;
+  --color-font: #ddd !important;
+  --color-divider: #4d4748 !important;
+}
+```
 
+## 修改工具栏颜色
+
+```css
+.menuBar {
+  background-color: #333;
+}
 ```

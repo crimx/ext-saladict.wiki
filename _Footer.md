@@ -5,7 +5,9 @@
 - 帮助更多朋友发现沙拉查词。请点按页面上方的 <kbd>★Star</kbd> 按钮收藏本项目以及在[谷歌商店][chrome]，[火狐商店][firefox]或 [Edge 商店][edge]上留好评。
 - 为项目修改错别字用词或提交代码（谢谢[贡献者们](https://github.com/crimx/ext-saladict/graphs/contributors)）。
 - 有什么高效使用沙拉查词的技巧欢迎向小伙伴们[分享](https://saladict.crimx.com/native.html)。
-- 打赏作者请他喝咖啡☕️和吃沙拉🥗补充精力。可选择定期多次或一次性投币（都选作者也是没意见的🤪）。感谢[所有支持沙拉查词的小伙伴们](https://saladict.crimx.com/backers.html)。
+- 打赏作者请他喝咖啡☕️和吃沙拉🥗补充精力。可选择定期多次或一次性投币（都选作者也是没意见的🤪）。感谢[所有为作者加油的小伙伴们](https://saladict.crimx.com/backers.html)。
+
+注意：沙拉查词为自由开源项目，任何人均可免费获取产品与源码。用户投币前请确认是出于心情愉悦自愿对作者个人的赠与支持。作者不提供任何针对该赠与的回报性质服务，不构成购买行为。
 
 <h4 align="center">通过 <a href="https://www.patreon.com/saladict" target="_blank">Patreon</a> 或 <a href="https://afdian.net/@crimx" target="_blank">爱发电</a> 定期请我喝咖啡</h4>
 

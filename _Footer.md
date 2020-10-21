@@ -11,6 +11,8 @@
 
 如果认为你的合法权益受到侵犯请马上联系[作者](https://github.com/crimx)。
 
+<br>
+
 <h4 align="center">通过 <a href="https://www.patreon.com/saladict" target="_blank">Patreon</a> 或 <a href="https://afdian.net/@crimx" target="_blank">爱发电</a> 定期请我喝咖啡</h4>
 
 <div align="center">
@@ -24,8 +26,21 @@
 
 <div align="center">
   <img height="200" src="https://image.baidu.com/search/down?tn=download&url=https://wx1.sinaimg.cn/large/6e3591e5gy1gc3922o4jbj207y07ygll.jpg" alt="wechat qrcode">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img height="200" src="https://image.baidu.com/search/down?tn=download&url=https://wx3.sinaimg.cn/large/6e3591e5gy1gc391wnfi5j209n09ldfo.jpg" alt="alipay qrcode">
 </div>
+
+<br>
+
+<h4 align="center">附上几个红包，每天都可以扫，保存下来也可以。不时有大额，领到可以用上。</h4>
+
+<p align="center">
+  <span><img width="200" style="width:200px" src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx1k9ruywj20nn16ak4t.jpg"></span>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx13s712ij20ku112qef.jpg"></span>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx1402zhxj20ku112ai4.jpg"></span>
+</p>
 
 [chrome]: https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg/reviews?hl=en
 [firefox]: https://addons.mozilla.org/firefox/addon/ext-saladict/

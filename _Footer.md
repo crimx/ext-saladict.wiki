@@ -35,8 +35,6 @@
 <h4 align="center">附上几个红包，每天都可以扫，保存下来也可以。不时有大额，领到可以用上。</h4>
 
 <p align="center">
-  <span><img width="200" style="width:200px" src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx1k9ruywj20nn16ak4t.jpg"></span>
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx13s712ij20ku112qef.jpg"></span>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/00218exvly1gu9cf1o7xgj60lb0xuwjq02.jpg"></span>

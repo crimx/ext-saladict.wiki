@@ -38,6 +38,8 @@
   <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/6e3591e5gy1gjx13s712ij20ku112qef.jpg"></span>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/00218exvly1gu9cf1o7xgj60lb0xuwjq02.jpg"></span>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <span class="support-rewards-qrcode"><img width="200" style="width:200px"src="https://tvax4.sinaimg.cn/large/00218exvly1gv8z4viamyj60m20w0adh02.jpg"></span>
 </p>
 
 [chrome]: https://chrome.google.com/webstore/detail/cdonnmffkdaoajfknoeeecmchibpmkmg/reviews?hl=en

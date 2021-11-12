@@ -4,7 +4,7 @@
 
 复制代码到「设置 -> 查词面板 -> 自定义查词面板样式」即可。
 
-有能力写 CSS 的欢迎分享更多例子帮助大家。
+有能力写 CSS 的欢迎前往上方的 [Discussions](https://github.com/crimx/ext-saladict/discussions/categories/theme-%E4%B8%BB%E9%A2%98) 分享更多的例子帮助大家。
 
 ## 修改全局色系（注意沙拉查词自带黑暗模式开关）
 
